@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+  line-height: 1.6;
+}
+
+.app {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #2d3748;
+}
+
+/* Skjema */
+.skjema {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.skjema h2 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #4a5568;
+}
+
+.input-gruppe {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.input-gruppe input {
+  flex: 1;
+  min-width: 150px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-gruppe input:focus {
+  border-color: #4299e1;
+}
+
+.input-gruppe button {
+  padding: 0.6rem 1.2rem;
+  background: #4299e1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-gruppe button:hover {
+  background: #3182ce;
+}
+
+/* Brukerliste */
+.bruker-liste {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.bruker-liste h2 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #4a5568;
+}
+
+.tomt {
+  color: #a0aec0;
+  text-align: center;
+  padding: 1rem;
+}
+
+.bruker-kort {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f7fafc;
+}
+
+.bruker-kort:last-child {
+  border-bottom: none;
+}
+
+.bruker-kort strong {
+  color: #2d3748;
+}
+
+.bruker-kort span {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Status */
+.status {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 0.85rem;
+}
+
+.ok {
+  color: #48bb78;
+  font-weight: 500;
+}
+
+.feil {
+  color: #e53e3e;
+}
